@@ -1,0 +1,28 @@
+package lager;
+
+import java.time.LocalDate;
+
+public class Ersatzteile extends Material {
+
+	// Maschinenbezogene Ersatzteile, wie Lager oder Riemen
+	
+	private String passendeMaschinenart;
+	
+	public Ersatzteil(String artikelnummer, String bezeichnung, String einheit, int bestand, int mindestbestand, int bestellmenge,
+			double preis, String lieferant, LocalDate verfallsdatum) {
+		super(artikelnummer, bezeichnung , einheit , bestand, mindestbestand , bestellmenge , preis , lieferant ) ;
+		this.passendeMaschinenart = passendeMaschinenart ;
+	}
+	
+	@Override
+	public String getTypInfo() {
+		return "Ersatzteil für " + passendeMaschinenart;
+		
+	}
+	
+	public String getPassendeMaschinenart() {
+		return passendeMaschinenart;
+	}
+}
+	
+	
