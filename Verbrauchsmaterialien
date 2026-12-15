@@ -1,0 +1,29 @@
+package lager;
+
+import java.time.LocalDate ;
+
+
+public class Verbrauchsmaterial extends Material {
+
+	
+	// Bildet Verbrauchsmaterialien wie Öl oder Filter in Echtzeit ab
+	
+	private LocalDate verfallsdatum;
+	
+	
+	public Verbrauchsmaterial(String artikelnummer, String bezeichnung, String einheit, int bestand, int mindestbestand, int bestellmenge,
+			double preis, String lieferant, LocalDate verfallsdatum) {
+		super(artikelnummer, bezeichnung , einheit , bestand, mindestbestand , bestellmenge , preis , lieferant ) ;
+		this.verfallsdatum = verfallsdatum ;
+		
+	}
+	@Override 
+	public String getTypInfo() {
+		return "Verbrauchsmaterial" + (verfallsdatum != null ? " (haltbar bis " + verfallsdatum + " )" : "");
+	}
+	public LocalDate getVerfallsdatum() {
+		return verfallsdatum;
+	
+	}
+	
+	
