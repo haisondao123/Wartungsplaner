@@ -1,0 +1,12 @@
+package lager;
+
+public class Bestellstatus {
+
+	// Mögliche Zustände einer Bestellung
+	
+	public enum BestellStatus {
+		VORGESCHLAGEN,
+		BESTELLT,
+		GELIEFERT
+	}
+}
